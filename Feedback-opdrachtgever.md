@@ -2,7 +2,7 @@
 
 Het is een mooi design. Ook is het goed bedacht dat je via een button het kleur-thema kan veranderen, hierdoor is de originele funda huisstijl gebleven, maar als het nodig is, is het ook toegankelijk. Ook ziet de lijst met huizen er beter uit nu de witruimte is aangepast en overal recht is.
 
-**Aandachtspunten:**
+### Aandachtspunten:
 - Mijn lijsten grid (mobiel) naar kijken of het gebruiksvriendelijk / toegankelijk is;
 - Edit button in een lijst positie veranderen, hij staat op dit moment op een niet goede plaats;
 - Bij de huizen info makelaar logo erbij toevoegen want nu is het niet duidelijk wat het is;
@@ -11,7 +11,7 @@ Het is een mooi design. Ook is het goed bedacht dat je via een button het kleur-
 
 ***
 
-**Oplossing feedback:**
+### Oplossing feedback:
 - Lijst-blokken opnieuw schetsen om te kijken hoe het toegankelijker kan (mobiel);
 - Prestatie test (hoe snel laadt de website);
 - Edit-button verplaatsen;
